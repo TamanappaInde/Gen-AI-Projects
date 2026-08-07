@@ -1,0 +1,7 @@
+Customer should upload KYC documents.
+
+System should process documents quickly.
+
+The uploaded document should be validated.
+
+Users should get notification.
